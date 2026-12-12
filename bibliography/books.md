@@ -1,0 +1,13 @@
+- "Principles of Fraud Examination", Joseph T. Wells and Thomas G. Keeton / Wiley (dec. 2026) [~650 pages] -- ? ---
+- "Fraud Detection and Risk Management in Internet Finance", Qingqing Ren and Hualing Liu / World Scientific (mar. 2026) [~300 pages] -- ? ---
+- "Doing Business with Criminals", Anton Moiseienko / Cambridge University Press (jun. 2025) [~250 pages] -- ? ---
+- "Rinsed", Geoff White / Penguin (jun. 2024) [~300 pages]
+- "The Crypto Launderers: Crime and Cryptocurrencies from the Dark Web to DeFi and Beyond", David Carlisle / Wiley (dec. 2023) [~300 pages]
+- "Illicit Money", Jessica Davis / Lynne Rienner (sep. 2021) [~250 pages]
+- "AML Transaction Monitoring Systems Implementation", Derek Chau and Maarten van Dijck Nemcsik / Wiley (dec. 2020) [~300 pages] -- X ---
+- "Mastering AML and Counter-Terrorist Financing", Tim Parkman / FT Publishing International (dec. 2019) [~400 pages]
+- "Corporate Fraud Handbook: Prevention and Detection", Joseph T. Wells / Wiley (may. 2017) [~450 pages]
+- "Trade-Based Money Laundering: The Next Frontier in International Money Laundering Enforcement", John A. Cassara / Wiley (nov. 2015) [~250 pages]
+- "AML Transaction Monitoring: Hands-on Guide", Bob Walsh / CreateSpace (oct. 2015) [~200 pages]
+- "Fraud Analytics Using Descriptive, Predictive, and Social Network Techniques: A Guide to Data Science for Fraud Detection", Bart Baesens, Véronique Van Vlasselaer and Wouter Verbeke / Wiley (aug. 2015) [~400 pages] -- ? ---
+- "The Laundrymen", Jeffrey Robinson / Simon & Schuster (apr. 1994) [~350 pages]
